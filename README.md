@@ -1,16 +1,25 @@
-## Hi there 👋
+## ⚡ Hi, I'm Miguel ⚡
 
-<!--
-**memomiguel/memomiguel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT technician (SMR, EQF 4) building small web apps and tools with **AI-assisted development**. Strengthening Python / backend fundamentals through [Boot.dev](https://www.boot.dev).
 
-Here are some ideas to get you started:
+**Background:** Erasmus+ formative web placement in Avezzano, Italy — four progressive projects up to a clinic SaaS MVP. Based near Madrid, Spain.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Looking at my work?** Start with [MediCloud](https://github.com/memomiguel/medicloud), [Life Assistant](https://github.com/memomiguel/LifeAssistantPublic) or [BombChampions](https://github.com/memomiguel/BombChampions).
+
+```text
+SMR graduate · Erasmus+ web projects · Cursor · Boot.dev (Python)
+```
+
+---
+
+## ⚡ Hola, soy Miguel ⚡
+
+Técnico en SMR (EQF 4). Desarrollo pequeñas aplicaciones y herramientas web con **desarrollo asistido por IA**. Amplío fundamentos de Python / backend con [Boot.dev](https://www.boot.dev).
+
+**Trayectoria:** Prácticas formativas Erasmus+ de desarrollo web en Avezzano, Italia — cuatro proyectos progresivos hasta un MVP SaaS para clínica. Cerca de Madrid, España.
+
+**¿Quieres ver mi trabajo?** Empieza por [MediCloud](https://github.com/memomiguel/medicloud), [Life Assistant](https://github.com/memomiguel/LifeAssistantPublic) o [BombChampions](https://github.com/memomiguel/BombChampions).
+
+```text
+Titulado SMR · Proyectos web Erasmus+ · Cursor · Boot.dev (Python)
+```
